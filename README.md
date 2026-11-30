@@ -7,6 +7,7 @@ A literature-derived database of UiO-66-based metal–organic frameworks.
 | Unique linkers | 39 |
 | Synthesis records | 127 |
 | Candidate linkers | 25 |
+
 The database contains linker structures, synthesis conditions, molecular descriptors and literature references.
 ## Data Download
 [UiO-66_Linker_Database.xlsx](./UiO-66_Linker_Database.xlsx)
